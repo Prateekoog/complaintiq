@@ -1,0 +1,2802 @@
+{
+ "weeks": [
+  {
+   "week": "2024-08-05",
+   "own_words": 1410,
+   "copied": 51
+  },
+  {
+   "week": "2024-08-12",
+   "own_words": 1407,
+   "copied": 60
+  },
+  {
+   "week": "2024-08-19",
+   "own_words": 1305,
+   "copied": 72
+  },
+  {
+   "week": "2024-08-26",
+   "own_words": 1272,
+   "copied": 88
+  },
+  {
+   "week": "2024-09-02",
+   "own_words": 1229,
+   "copied": 105
+  },
+  {
+   "week": "2024-09-09",
+   "own_words": 1302,
+   "copied": 76
+  },
+  {
+   "week": "2024-09-16",
+   "own_words": 1310,
+   "copied": 91
+  },
+  {
+   "week": "2024-09-23",
+   "own_words": 1292,
+   "copied": 114
+  },
+  {
+   "week": "2024-09-30",
+   "own_words": 1365,
+   "copied": 76
+  },
+  {
+   "week": "2024-10-07",
+   "own_words": 1262,
+   "copied": 74
+  },
+  {
+   "week": "2024-10-14",
+   "own_words": 1262,
+   "copied": 49
+  },
+  {
+   "week": "2024-10-21",
+   "own_words": 1364,
+   "copied": 65
+  },
+  {
+   "week": "2024-10-28",
+   "own_words": 1344,
+   "copied": 70
+  },
+  {
+   "week": "2024-11-04",
+   "own_words": 1401,
+   "copied": 73
+  },
+  {
+   "week": "2024-11-11",
+   "own_words": 1684,
+   "copied": 66
+  },
+  {
+   "week": "2024-11-18",
+   "own_words": 1406,
+   "copied": 100
+  },
+  {
+   "week": "2024-11-25",
+   "own_words": 1197,
+   "copied": 84
+  },
+  {
+   "week": "2024-12-02",
+   "own_words": 1498,
+   "copied": 85
+  },
+  {
+   "week": "2024-12-09",
+   "own_words": 1411,
+   "copied": 68
+  },
+  {
+   "week": "2024-12-16",
+   "own_words": 1626,
+   "copied": 88
+  },
+  {
+   "week": "2024-12-23",
+   "own_words": 1327,
+   "copied": 56
+  },
+  {
+   "week": "2024-12-30",
+   "own_words": 1469,
+   "copied": 79
+  },
+  {
+   "week": "2025-01-06",
+   "own_words": 1563,
+   "copied": 162
+  },
+  {
+   "week": "2025-01-13",
+   "own_words": 8408,
+   "copied": 31763
+  },
+  {
+   "week": "2025-01-20",
+   "own_words": 3448,
+   "copied": 8764
+  },
+  {
+   "week": "2025-01-27",
+   "own_words": 2571,
+   "copied": 2212
+  },
+  {
+   "week": "2025-02-03",
+   "own_words": 2033,
+   "copied": 1457
+  },
+  {
+   "week": "2025-02-10",
+   "own_words": 1658,
+   "copied": 951
+  },
+  {
+   "week": "2025-02-17",
+   "own_words": 1586,
+   "copied": 464
+  },
+  {
+   "week": "2025-02-24",
+   "own_words": 1409,
+   "copied": 429
+  }
+ ],
+ "alarms": [
+  {
+   "week": "2024-11-04",
+   "view": 1,
+   "new": true,
+   "lead": "overdraft fees",
+   "also": [
+    "union",
+    "credit union",
+    "charging",
+    "charged",
+    "available",
+    "charges"
+   ],
+   "score": 7.0,
+   "complaints": 52,
+   "expected": 14.4,
+   "labels": 4,
+   "largest_label": 0.6,
+   "largest_firm": 0.71,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-11-11",
+   "view": 1,
+   "new": false,
+   "lead": "overdraft",
+   "also": [
+    "fees",
+    "charged",
+    "credit union",
+    "union",
+    "oops",
+    "fee"
+   ],
+   "score": 15.4,
+   "complaints": 210,
+   "expected": 49.6,
+   "labels": 10,
+   "largest_label": 0.74,
+   "largest_firm": 0.84,
+   "copied": 0.01
+  },
+  {
+   "week": "2024-11-11",
+   "view": 1,
+   "new": false,
+   "lead": "draft fees",
+   "also": [],
+   "score": 5.9,
+   "complaints": 15,
+   "expected": 1.1,
+   "labels": 1,
+   "largest_label": 0.93,
+   "largest_firm": 1.0,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-11-18",
+   "view": 4,
+   "new": false,
+   "lead": "overdraft",
+   "also": [
+    "fees",
+    "charged",
+    "credit union",
+    "union",
+    "oops",
+    "fee"
+   ],
+   "score": 12.1,
+   "complaints": 369,
+   "expected": 141.6,
+   "labels": 18,
+   "largest_label": 0.64,
+   "largest_firm": 0.67,
+   "copied": 0.01
+  },
+  {
+   "week": "2024-11-18",
+   "view": 4,
+   "new": false,
+   "lead": "draft fees",
+   "also": [],
+   "score": 5.1,
+   "complaints": 21,
+   "expected": 2.2,
+   "labels": 1,
+   "largest_label": 0.95,
+   "largest_firm": 1.0,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-11-25",
+   "view": 1,
+   "new": true,
+   "lead": "holiday",
+   "also": [
+    "bank",
+    "time",
+    "money",
+    "account"
+   ],
+   "score": 4.8,
+   "complaints": 19,
+   "expected": 4.3,
+   "labels": 1,
+   "largest_label": 0.21,
+   "largest_firm": 0.16,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-11-25",
+   "view": 4,
+   "new": false,
+   "lead": "overdraft",
+   "also": [
+    "fees",
+    "charged",
+    "credit union",
+    "union",
+    "oops",
+    "fee"
+   ],
+   "score": 12.8,
+   "complaints": 378,
+   "expected": 138.1,
+   "labels": 19,
+   "largest_label": 0.66,
+   "largest_firm": 0.69,
+   "copied": 0.01
+  },
+  {
+   "week": "2024-11-25",
+   "view": 4,
+   "new": false,
+   "lead": "oops",
+   "also": [
+    "program",
+    "charged",
+    "fees"
+   ],
+   "score": 5.5,
+   "complaints": 23,
+   "expected": 2.1,
+   "labels": 1,
+   "largest_label": 0.78,
+   "largest_firm": 0.96,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-11-25",
+   "view": 4,
+   "new": false,
+   "lead": "holiday",
+   "also": [
+    "weekend",
+    "days",
+    "business days",
+    "'s",
+    "day",
+    "bank"
+   ],
+   "score": 5.4,
+   "complaints": 42,
+   "expected": 10.3,
+   "labels": 4,
+   "largest_label": 0.17,
+   "largest_firm": 0.17,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-11-25",
+   "view": 4,
+   "new": false,
+   "lead": "draft fees",
+   "also": [],
+   "score": 4.9,
+   "complaints": 18,
+   "expected": 1.5,
+   "labels": 1,
+   "largest_label": 0.94,
+   "largest_firm": 1.0,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-11-25",
+   "view": 4,
+   "new": true,
+   "lead": "financial emotional",
+   "also": [
+    "distress",
+    "significant",
+    "caused",
+    "caused significant",
+    "despite",
+    "stress"
+   ],
+   "score": 4.8,
+   "complaints": 28,
+   "expected": 5.6,
+   "labels": 3,
+   "largest_label": 0.25,
+   "largest_firm": 0.11,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-12-02",
+   "view": 4,
+   "new": false,
+   "lead": "overdraft",
+   "also": [
+    "fees",
+    "charged",
+    "credit union",
+    "union",
+    "oops",
+    "fee"
+   ],
+   "score": 9.5,
+   "complaints": 352,
+   "expected": 170.3,
+   "labels": 16,
+   "largest_label": 0.65,
+   "largest_firm": 0.63,
+   "copied": 0.02
+  },
+  {
+   "week": "2024-12-02",
+   "view": 4,
+   "new": false,
+   "lead": "holiday",
+   "also": [
+    "business days",
+    "days",
+    "hours",
+    "day",
+    "take",
+    "long"
+   ],
+   "score": 5.8,
+   "complaints": 48,
+   "expected": 11.6,
+   "labels": 6,
+   "largest_label": 0.19,
+   "largest_firm": 0.15,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-12-02",
+   "view": 4,
+   "new": true,
+   "lead": "crypto",
+   "also": [
+    "wallet",
+    "platform",
+    "sell",
+    "com",
+    "cryptocurrency",
+    "assets"
+   ],
+   "score": 5.3,
+   "complaints": 67,
+   "expected": 24.7,
+   "labels": 6,
+   "largest_label": 0.3,
+   "largest_firm": 0.25,
+   "copied": 0.06
+  },
+  {
+   "week": "2024-12-02",
+   "view": 4,
+   "new": false,
+   "lead": "holidays",
+   "also": [
+    "phone",
+    "days",
+    "said",
+    "call",
+    "one",
+    "told"
+   ],
+   "score": 5.1,
+   "complaints": 24,
+   "expected": 3.1,
+   "labels": 1,
+   "largest_label": 0.25,
+   "largest_firm": 0.12,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-12-02",
+   "view": 4,
+   "new": false,
+   "lead": "financial emotional",
+   "also": [
+    "distress",
+    "significant",
+    "caused",
+    "caused significant",
+    "despite",
+    "including"
+   ],
+   "score": 5.0,
+   "complaints": 35,
+   "expected": 8.3,
+   "labels": 4,
+   "largest_label": 0.26,
+   "largest_firm": 0.14,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-12-09",
+   "view": 4,
+   "new": false,
+   "lead": "crypto",
+   "also": [
+    "wallet",
+    "sell",
+    "platform",
+    "exchange",
+    "cryptocurrency",
+    "withdraw"
+   ],
+   "score": 5.3,
+   "complaints": 74,
+   "expected": 29.1,
+   "labels": 6,
+   "largest_label": 0.3,
+   "largest_firm": 0.3,
+   "copied": 0.05
+  },
+  {
+   "week": "2024-12-09",
+   "view": 4,
+   "new": false,
+   "lead": "financial emotional",
+   "also": [
+    "caused",
+    "distress",
+    "significant",
+    "caused significant",
+    "despite",
+    "actions"
+   ],
+   "score": 5.3,
+   "complaints": 41,
+   "expected": 10.5,
+   "labels": 3,
+   "largest_label": 0.22,
+   "largest_firm": 0.15,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-12-09",
+   "view": 4,
+   "new": false,
+   "lead": "holidays",
+   "also": [
+    "take",
+    "use",
+    "days",
+    "due",
+    "told",
+    "said"
+   ],
+   "score": 5.2,
+   "complaints": 32,
+   "expected": 6.4,
+   "labels": 3,
+   "largest_label": 0.22,
+   "largest_firm": 0.16,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-12-16",
+   "view": 1,
+   "new": true,
+   "lead": "scammer",
+   "also": [
+    "scammed",
+    "scam",
+    "money",
+    "fraud",
+    "transfer",
+    "fraudulent"
+   ],
+   "score": 5.4,
+   "complaints": 45,
+   "expected": 16.1,
+   "labels": 3,
+   "largest_label": 0.58,
+   "largest_firm": 0.24,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-12-16",
+   "view": 4,
+   "new": false,
+   "lead": "holidays",
+   "also": [
+    "days",
+    "told",
+    "use",
+    "understand",
+    "take",
+    "time"
+   ],
+   "score": 6.0,
+   "complaints": 41,
+   "expected": 7.8,
+   "labels": 5,
+   "largest_label": 0.2,
+   "largest_firm": 0.15,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-12-16",
+   "view": 4,
+   "new": false,
+   "lead": "caused significant",
+   "also": [
+    "financial",
+    "despite",
+    "distress",
+    "matter",
+    "resolution",
+    "inconvenience"
+   ],
+   "score": 5.1,
+   "complaints": 153,
+   "expected": 86.3,
+   "labels": 18,
+   "largest_label": 0.12,
+   "largest_firm": 0.1,
+   "copied": 0.0
+  },
+  {
+   "week": "2024-12-23",
+   "view": 4,
+   "new": false,
+   "lead": "caused significant",
+   "also": [
+    "financial",
+    "despite",
+    "distress",
+    "matter",
+    "resolution",
+    "inconvenience"
+   ],
+   "score": 5.0,
+   "complaints": 166,
+   "expected": 96.6,
+   "labels": 18,
+   "largest_label": 0.12,
+   "largest_firm": 0.1,
+   "copied": 0.01
+  },
+  {
+   "week": "2025-01-06",
+   "view": 1,
+   "new": true,
+   "lead": "information",
+   "also": [
+    "provide",
+    "regarding",
+    "provided",
+    "address",
+    "writing",
+    "during"
+   ],
+   "score": 4.7,
+   "complaints": 467,
+   "expected": 380.2,
+   "labels": 43,
+   "largest_label": 0.09,
+   "largest_firm": 0.1,
+   "copied": 0.15
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "direct deposit",
+   "also": [
+    "employer",
+    "technical",
+    "bills",
+    "technical issues",
+    "morning",
+    "paycheck"
+   ],
+   "score": 29.0,
+   "complaints": 1082,
+   "expected": 205.5,
+   "labels": 18,
+   "largest_label": 0.75,
+   "largest_firm": 0.94,
+   "copied": 0.53
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "cfpb lawsuit",
+   "also": [
+    "disputes",
+    "light",
+    "recent",
+    "concerns",
+    "handling",
+    "platform"
+   ],
+   "score": 28.2,
+   "complaints": 436,
+   "expected": 2.0,
+   "labels": 4,
+   "largest_label": 0.94,
+   "largest_firm": 0.97,
+   "copied": 0.96
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "wrong person",
+   "also": [
+    "sent",
+    "sent money",
+    "money",
+    "accidentally",
+    "money sent",
+    "accidentally sent"
+   ],
+   "score": 22.0,
+   "complaints": 275,
+   "expected": 3.7,
+   "labels": 11,
+   "largest_label": 0.3,
+   "largest_firm": 0.67,
+   "copied": 0.03
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "vulnerable",
+   "also": [
+    "leaving",
+    "financial",
+    "platform",
+    "unprotected",
+    "failed",
+    "protection act"
+   ],
+   "score": 21.0,
+   "complaints": 322,
+   "expected": 22.4,
+   "labels": 4,
+   "largest_label": 0.87,
+   "largest_firm": 0.5,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "overdraft fees",
+   "also": [
+    "charged",
+    "credit union",
+    "union",
+    "sufficient funds",
+    "sufficient",
+    "regarding multiple"
+   ],
+   "score": 16.8,
+   "complaints": 423,
+   "expected": 108.2,
+   "labels": 8,
+   "largest_label": 0.83,
+   "largest_firm": 0.89,
+   "copied": 0.88
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "paycheck",
+   "also": [
+    "deposited",
+    "bills",
+    "still",
+    "morning",
+    "deposits",
+    "pay"
+   ],
+   "score": 17.0,
+   "complaints": 252,
+   "expected": 30.5,
+   "labels": 8,
+   "largest_label": 0.69,
+   "largest_firm": 0.92,
+   "copied": 0.02
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": false,
+   "lead": "money",
+   "also": [
+    "back",
+    "sent",
+    "send",
+    "never",
+    "took",
+    "sending"
+   ],
+   "score": 14.0,
+   "complaints": 2348,
+   "expected": 1729.1,
+   "labels": 46,
+   "largest_label": 0.22,
+   "largest_firm": 0.29,
+   "copied": 0.05
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "express concerns",
+   "also": [
+    "writing",
+    "regarding",
+    "disputes",
+    "formally",
+    "writing formally",
+    "handling disputes"
+   ],
+   "score": 11.7,
+   "complaints": 78,
+   "expected": 3.9,
+   "labels": 2,
+   "largest_label": 0.85,
+   "largest_firm": 0.88,
+   "copied": 0.96
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "inadequate customer",
+   "also": [
+    "against",
+    "complaint against",
+    "practices",
+    "service",
+    "unfair",
+    "protection act"
+   ],
+   "score": 11.6,
+   "complaints": 72,
+   "expected": 3.0,
+   "labels": 1,
+   "largest_label": 0.92,
+   "largest_firm": 0.96,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": false,
+   "lead": "direct deposits",
+   "also": [
+    "outage",
+    "third",
+    "third party",
+    "technical",
+    "issue",
+    "party"
+   ],
+   "score": 9.5,
+   "complaints": 78,
+   "expected": 11.6,
+   "labels": 5,
+   "largest_label": 0.62,
+   "largest_firm": 0.88,
+   "copied": 0.08
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "lost funds",
+   "also": [
+    "recovering",
+    "impossible",
+    "failed",
+    "institution",
+    "disputes",
+    "claims"
+   ],
+   "score": 9.3,
+   "complaints": 54,
+   "expected": 4.0,
+   "labels": 1,
+   "largest_label": 0.93,
+   "largest_firm": 0.89,
+   "copied": 0.96
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "performance savings",
+   "also": [
+    "interest",
+    "high",
+    "rates",
+    "rate",
+    "account"
+   ],
+   "score": 7.9,
+   "complaints": 25,
+   "expected": 0.0,
+   "labels": 3,
+   "largest_label": 0.48,
+   "largest_firm": 1.0,
+   "copied": 0.81
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "cfpa",
+   "also": [
+    "protection act",
+    "unfair",
+    "act",
+    "efta",
+    "financial protection",
+    "against"
+   ],
+   "score": 7.6,
+   "complaints": 36,
+   "expected": 2.8,
+   "labels": 1,
+   "largest_label": 0.94,
+   "largest_firm": 0.97,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": true,
+   "lead": "zelles",
+   "also": [
+    "handling",
+    "handling disputes",
+    "disputes",
+    "regarding",
+    "significant",
+    "platform"
+   ],
+   "score": 7.4,
+   "complaints": 30,
+   "expected": 1.6,
+   "labels": 1,
+   "largest_label": 0.9,
+   "largest_firm": 1.0,
+   "copied": 0.9
+  },
+  {
+   "week": "2025-01-13",
+   "view": 1,
+   "new": false,
+   "lead": "draft fees",
+   "also": [
+    "charged",
+    "credit union",
+    "union",
+    "credit",
+    "funds",
+    "due"
+   ],
+   "score": 6.9,
+   "complaints": 36,
+   "expected": 4.3,
+   "labels": 1,
+   "largest_label": 0.89,
+   "largest_firm": 0.94,
+   "copied": 0.44
+  },
+  {
+   "week": "2025-01-20",
+   "view": 1,
+   "new": false,
+   "lead": "wrong person",
+   "also": [
+    "sent",
+    "sent money",
+    "money",
+    "money back",
+    "send",
+    "back"
+   ],
+   "score": 14.3,
+   "complaints": 83,
+   "expected": 1.8,
+   "labels": 6,
+   "largest_label": 0.27,
+   "largest_firm": 0.65,
+   "copied": 0.03
+  },
+  {
+   "week": "2025-01-20",
+   "view": 1,
+   "new": false,
+   "lead": "vulnerable",
+   "also": [
+    "leaving",
+    "platform",
+    "failed",
+    "financial",
+    "dispute resolution",
+    "error resolution"
+   ],
+   "score": 13.6,
+   "complaints": 113,
+   "expected": 11.4,
+   "labels": 1,
+   "largest_label": 0.88,
+   "largest_firm": 0.5,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-01-20",
+   "view": 1,
+   "new": false,
+   "lead": "overdraft fees",
+   "also": [
+    "credit union",
+    "charged",
+    "union",
+    "posting",
+    "posting charges",
+    "charges credits"
+   ],
+   "score": 10.3,
+   "complaints": 169,
+   "expected": 56.2,
+   "labels": 5,
+   "largest_label": 0.8,
+   "largest_firm": 0.83,
+   "copied": 0.89
+  },
+  {
+   "week": "2025-01-20",
+   "view": 1,
+   "new": false,
+   "lead": "cfpb lawsuit",
+   "also": [
+    "disputes",
+    "concerns",
+    "handling",
+    "light",
+    "express concerns",
+    "express"
+   ],
+   "score": 8.2,
+   "complaints": 28,
+   "expected": 0.8,
+   "labels": 1,
+   "largest_label": 0.89,
+   "largest_firm": 0.86,
+   "copied": 0.97
+  },
+  {
+   "week": "2025-01-20",
+   "view": 1,
+   "new": false,
+   "lead": "service unfair",
+   "also": [
+    "inadequate customer",
+    "due inadequate",
+    "inadequate",
+    "protection act",
+    "practices",
+    "complaint against"
+   ],
+   "score": 7.0,
+   "complaints": 16,
+   "expected": 0.0,
+   "labels": 1,
+   "largest_label": 0.81,
+   "largest_firm": 0.81,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-01-20",
+   "view": 1,
+   "new": false,
+   "lead": "performance savings",
+   "also": [
+    "interest",
+    "account"
+   ],
+   "score": 6.8,
+   "complaints": 15,
+   "expected": 0.0,
+   "labels": 1,
+   "largest_label": 0.67,
+   "largest_firm": 1.0,
+   "copied": 0.81
+  },
+  {
+   "week": "2025-01-20",
+   "view": 1,
+   "new": false,
+   "lead": "sending money",
+   "also": [
+    "person",
+    "using",
+    "send",
+    "sent",
+    "time",
+    "said"
+   ],
+   "score": 6.1,
+   "complaints": 46,
+   "expected": 12.4,
+   "labels": 5,
+   "largest_label": 0.22,
+   "largest_firm": 0.37,
+   "copied": 0.0
+  },
+  {
+   "week": "2025-01-20",
+   "view": 1,
+   "new": true,
+   "lead": "cash apps",
+   "also": [
+    "unauthorized",
+    "transactions",
+    "caused",
+    "help",
+    "dispute",
+    "financial"
+   ],
+   "score": 5.9,
+   "complaints": 27,
+   "expected": 4.3,
+   "labels": 4,
+   "largest_label": 0.26,
+   "largest_firm": 1.0,
+   "copied": 0.16
+  },
+  {
+   "week": "2025-01-20",
+   "view": 1,
+   "new": false,
+   "lead": "money",
+   "also": [
+    "back",
+    "someone",
+    "sent",
+    "send",
+    "took",
+    "deposit"
+   ],
+   "score": 4.7,
+   "complaints": 1052,
+   "expected": 918.3,
+   "labels": 38,
+   "largest_label": 0.14,
+   "largest_firm": 0.3,
+   "copied": 0.03
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "vulnerable",
+   "also": [
+    "leaving",
+    "platform",
+    "failed",
+    "scams",
+    "offenders",
+    "exploit"
+   ],
+   "score": 23.9,
+   "complaints": 670,
+   "expected": 42.5,
+   "labels": 9,
+   "largest_label": 0.88,
+   "largest_firm": 0.6,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "direct deposit",
+   "also": [
+    "employer",
+    "technical",
+    "bills",
+    "technical issues",
+    "paycheck",
+    "morning"
+   ],
+   "score": 21.8,
+   "complaints": 1220,
+   "expected": 348.1,
+   "labels": 24,
+   "largest_label": 0.7,
+   "largest_firm": 0.84,
+   "copied": 0.51
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "wrong person",
+   "also": [
+    "sent",
+    "sent money",
+    "money",
+    "accidentally",
+    "money sent",
+    "accidentally sent"
+   ],
+   "score": 20.3,
+   "complaints": 358,
+   "expected": 4.6,
+   "labels": 12,
+   "largest_label": 0.29,
+   "largest_firm": 0.66,
+   "copied": 0.03
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "recent cfpb",
+   "also": [
+    "lawsuit",
+    "findings",
+    "writing",
+    "light",
+    "concerns",
+    "disputes"
+   ],
+   "score": 17.6,
+   "complaints": 251,
+   "expected": 1.1,
+   "labels": 4,
+   "largest_label": 0.65,
+   "largest_firm": 0.66,
+   "copied": 0.97
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "paycheck",
+   "also": [
+    "deposited",
+    "bills",
+    "deposits",
+    "morning",
+    "employer",
+    "still"
+   ],
+   "score": 11.2,
+   "complaints": 293,
+   "expected": 78.3,
+   "labels": 11,
+   "largest_label": 0.63,
+   "largest_firm": 0.83,
+   "copied": 0.02
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "handling disputes",
+   "also": [
+    "express",
+    "concerns",
+    "zelles",
+    "regarding",
+    "concerns regarding",
+    "writing"
+   ],
+   "score": 11.2,
+   "complaints": 141,
+   "expected": 10.8,
+   "labels": 3,
+   "largest_label": 0.85,
+   "largest_firm": 0.84,
+   "copied": 0.96
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "sent money",
+   "also": [
+    "back",
+    "person",
+    "someone",
+    "sending",
+    "scammed",
+    "send"
+   ],
+   "score": 10.6,
+   "complaints": 356,
+   "expected": 125.5,
+   "labels": 18,
+   "largest_label": 0.25,
+   "largest_firm": 0.49,
+   "copied": 0.04
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "inadequate customer",
+   "also": [
+    "against",
+    "complaint against",
+    "unfair practices",
+    "protection act",
+    "unfair",
+    "practices"
+   ],
+   "score": 10.2,
+   "complaints": 109,
+   "expected": 7.4,
+   "labels": 3,
+   "largest_label": 0.86,
+   "largest_firm": 0.89,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": true,
+   "lead": "posting charges",
+   "also": [
+    "credits",
+    "sufficient funds",
+    "multiple overdraft",
+    "sufficient",
+    "transactions authorized",
+    "having sufficient"
+   ],
+   "score": 9.5,
+   "complaints": 67,
+   "expected": 0.0,
+   "labels": 1,
+   "largest_label": 0.97,
+   "largest_firm": 0.99,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "money",
+   "also": [
+    "back",
+    "send",
+    "took",
+    "never",
+    "said",
+    "give"
+   ],
+   "score": 8.5,
+   "complaints": 4087,
+   "expected": 3478.2,
+   "labels": 61,
+   "largest_label": 0.15,
+   "largest_firm": 0.2,
+   "copied": 0.04
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "failed investigate",
+   "also": [
+    "claims",
+    "financial institution",
+    "institution",
+    "adequately",
+    "financial",
+    "claims adequately"
+   ],
+   "score": 7.8,
+   "complaints": 53,
+   "expected": 1.9,
+   "labels": 3,
+   "largest_label": 0.74,
+   "largest_firm": 0.75,
+   "copied": 0.97
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "performance savings",
+   "also": [
+    "interest",
+    "rates",
+    "high",
+    "yield",
+    "high yield",
+    "highest"
+   ],
+   "score": 7.3,
+   "complaints": 37,
+   "expected": 0.0,
+   "labels": 4,
+   "largest_label": 0.57,
+   "largest_firm": 1.0,
+   "copied": 0.81
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "lawsuit",
+   "also": [
+    "class action",
+    "class",
+    "cfpb",
+    "consumers",
+    "action",
+    "against"
+   ],
+   "score": 6.7,
+   "complaints": 167,
+   "expected": 68.1,
+   "labels": 11,
+   "largest_label": 0.41,
+   "largest_firm": 0.43,
+   "copied": 0.93
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "direct deposits",
+   "also": [
+    "outage",
+    "third",
+    "third party",
+    "technical",
+    "party",
+    "checking account"
+   ],
+   "score": 6.1,
+   "complaints": 91,
+   "expected": 28.0,
+   "labels": 7,
+   "largest_label": 0.56,
+   "largest_firm": 0.77,
+   "copied": 0.08
+  },
+  {
+   "week": "2025-01-20",
+   "view": 4,
+   "new": false,
+   "lead": "overdraft fees",
+   "also": [
+    "charged",
+    "credit union",
+    "union",
+    "sufficient funds",
+    "insufficient",
+    "sufficient"
+   ],
+   "score": 6.1,
+   "complaints": 318,
+   "expected": 187.5,
+   "labels": 6,
+   "largest_label": 0.85,
+   "largest_firm": 0.84,
+   "copied": 0.87
+  },
+  {
+   "week": "2025-01-27",
+   "view": 1,
+   "new": false,
+   "lead": "wrong person",
+   "also": [
+    "sent",
+    "money",
+    "send",
+    "back"
+   ],
+   "score": 7.9,
+   "complaints": 27,
+   "expected": 1.3,
+   "labels": 2,
+   "largest_label": 0.37,
+   "largest_firm": 0.48,
+   "copied": 0.0
+  },
+  {
+   "week": "2025-01-27",
+   "view": 1,
+   "new": true,
+   "lead": "comply error",
+   "also": [
+    "unprotected",
+    "fraud platform",
+    "resolution requirements",
+    "unfair practices",
+    "protection act",
+    "inadequate customer"
+   ],
+   "score": 6.9,
+   "complaints": 14,
+   "expected": 0.0,
+   "labels": 1,
+   "largest_label": 0.86,
+   "largest_firm": 0.93,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-01-27",
+   "view": 1,
+   "new": false,
+   "lead": "cash apps",
+   "also": [
+    "unauthorized transactions",
+    "financial",
+    "unauthorized",
+    "transactions",
+    "despite",
+    "customer support"
+   ],
+   "score": 6.0,
+   "complaints": 25,
+   "expected": 3.7,
+   "labels": 3,
+   "largest_label": 0.28,
+   "largest_firm": 0.96,
+   "copied": 0.24
+  },
+  {
+   "week": "2025-01-27",
+   "view": 1,
+   "new": true,
+   "lead": "live agent",
+   "also": [],
+   "score": 5.6,
+   "complaints": 23,
+   "expected": 3.7,
+   "labels": 3,
+   "largest_label": 0.3,
+   "largest_firm": 0.74,
+   "copied": 0.04
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "vulnerable",
+   "also": [
+    "leaving",
+    "platform",
+    "failed",
+    "scams",
+    "offenders",
+    "financial"
+   ],
+   "score": 23.5,
+   "complaints": 691,
+   "expected": 46.8,
+   "labels": 9,
+   "largest_label": 0.87,
+   "largest_firm": 0.59,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "direct deposit",
+   "also": [
+    "employer",
+    "technical",
+    "bills",
+    "technical issues",
+    "paycheck",
+    "morning"
+   ],
+   "score": 20.6,
+   "complaints": 1228,
+   "expected": 373.8,
+   "labels": 25,
+   "largest_label": 0.69,
+   "largest_firm": 0.84,
+   "copied": 0.51
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "wrong person",
+   "also": [
+    "sent",
+    "sent money",
+    "money",
+    "accidentally",
+    "accidentally sent",
+    "money sent"
+   ],
+   "score": 20.1,
+   "complaints": 382,
+   "expected": 7.5,
+   "labels": 13,
+   "largest_label": 0.27,
+   "largest_firm": 0.65,
+   "copied": 0.03
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "cfpb lawsuit",
+   "also": [
+    "disputes",
+    "light",
+    "recent",
+    "concerns",
+    "handling",
+    "handling disputes"
+   ],
+   "score": 17.3,
+   "complaints": 256,
+   "expected": 1.2,
+   "labels": 5,
+   "largest_label": 0.91,
+   "largest_firm": 0.93,
+   "copied": 0.96
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "regarding multiple",
+   "also": [
+    "despite having",
+    "posting charges",
+    "charges credits",
+    "sufficient funds",
+    "having sufficient",
+    "posting"
+   ],
+   "score": 11.5,
+   "complaints": 116,
+   "expected": 1.2,
+   "labels": 2,
+   "largest_label": 0.87,
+   "largest_firm": 0.89,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "paycheck",
+   "also": [
+    "deposited",
+    "bills",
+    "deposits",
+    "morning",
+    "employer",
+    "still"
+   ],
+   "score": 11.4,
+   "complaints": 299,
+   "expected": 75.5,
+   "labels": 12,
+   "largest_label": 0.62,
+   "largest_firm": 0.81,
+   "copied": 0.02
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "inadequate customer",
+   "also": [
+    "complaint against",
+    "against",
+    "unfair practices",
+    "protection act",
+    "practices",
+    "unfair"
+   ],
+   "score": 10.2,
+   "complaints": 118,
+   "expected": 8.1,
+   "labels": 3,
+   "largest_label": 0.86,
+   "largest_firm": 0.89,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "money",
+   "also": [
+    "back",
+    "send",
+    "sent",
+    "took",
+    "never",
+    "sending"
+   ],
+   "score": 10.1,
+   "complaints": 4841,
+   "expected": 4040.6,
+   "labels": 59,
+   "largest_label": 0.16,
+   "largest_firm": 0.23,
+   "copied": 0.04
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "failed investigate",
+   "also": [
+    "claims",
+    "disputes",
+    "adequately",
+    "claims adequately",
+    "express",
+    "despite using"
+   ],
+   "score": 8.9,
+   "complaints": 79,
+   "expected": 4.2,
+   "labels": 1,
+   "largest_label": 0.85,
+   "largest_firm": 0.82,
+   "copied": 0.97
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "performance savings",
+   "also": [
+    "interest",
+    "rates",
+    "high",
+    "yield",
+    "high yield",
+    "interest rates"
+   ],
+   "score": 7.9,
+   "complaints": 46,
+   "expected": 0.0,
+   "labels": 4,
+   "largest_label": 0.57,
+   "largest_firm": 1.0,
+   "copied": 0.8
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "overdraft fees",
+   "also": [
+    "charged",
+    "credit union",
+    "union",
+    "sufficient funds",
+    "sufficient",
+    "posting"
+   ],
+   "score": 7.7,
+   "complaints": 383,
+   "expected": 200.8,
+   "labels": 8,
+   "largest_label": 0.84,
+   "largest_firm": 0.83,
+   "copied": 0.88
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "zelles",
+   "also": [
+    "handling",
+    "disputes",
+    "handling disputes",
+    "concerns",
+    "writing",
+    "platform"
+   ],
+   "score": 7.3,
+   "complaints": 56,
+   "expected": 4.0,
+   "labels": 1,
+   "largest_label": 0.88,
+   "largest_firm": 1.0,
+   "copied": 0.9
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "cfpa",
+   "also": [
+    "protection act",
+    "efta",
+    "unfair",
+    "act",
+    "against",
+    "financial protection"
+   ],
+   "score": 6.2,
+   "complaints": 52,
+   "expected": 7.0,
+   "labels": 1,
+   "largest_label": 0.81,
+   "largest_firm": 0.79,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "direct deposits",
+   "also": [
+    "outage",
+    "technical",
+    "third",
+    "third party",
+    "party",
+    "issue"
+   ],
+   "score": 6.0,
+   "complaints": 90,
+   "expected": 26.8,
+   "labels": 6,
+   "largest_label": 0.57,
+   "largest_firm": 0.79,
+   "copied": 0.08
+  },
+  {
+   "week": "2025-01-27",
+   "view": 4,
+   "new": false,
+   "lead": "offenders",
+   "also": [
+    "consumers",
+    "repeat",
+    "protect consumers",
+    "allowed",
+    "allowed repeat",
+    "protect"
+   ],
+   "score": 5.8,
+   "complaints": 24,
+   "expected": 0.0,
+   "labels": 1,
+   "largest_label": 0.92,
+   "largest_firm": 0.96,
+   "copied": 0.96
+  },
+  {
+   "week": "2025-02-03",
+   "view": 1,
+   "new": false,
+   "lead": "against inc",
+   "also": [
+    "filing",
+    "filing complaint",
+    "complaint",
+    "protection",
+    "multiple",
+    "resolution"
+   ],
+   "score": 6.5,
+   "complaints": 17,
+   "expected": 0.9,
+   "labels": 2,
+   "largest_label": 0.47,
+   "largest_firm": 0.88,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-03",
+   "view": 1,
+   "new": true,
+   "lead": "filing formal",
+   "also": [
+    "complaint against",
+    "complaint",
+    "against",
+    "financial",
+    "against bank",
+    "cfpb"
+   ],
+   "score": 4.8,
+   "complaints": 27,
+   "expected": 7.7,
+   "labels": 1,
+   "largest_label": 0.11,
+   "largest_firm": 0.3,
+   "copied": 0.03
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "vulnerable",
+   "also": [
+    "leaving",
+    "platform",
+    "failed",
+    "scams",
+    "offenders",
+    "financial"
+   ],
+   "score": 22.8,
+   "complaints": 704,
+   "expected": 55.8,
+   "labels": 8,
+   "largest_label": 0.87,
+   "largest_firm": 0.59,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "direct deposit",
+   "also": [
+    "employer",
+    "technical",
+    "bills",
+    "technical issues",
+    "paycheck",
+    "morning"
+   ],
+   "score": 20.1,
+   "complaints": 1234,
+   "expected": 385.0,
+   "labels": 25,
+   "largest_label": 0.68,
+   "largest_firm": 0.84,
+   "copied": 0.51
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "wrong person",
+   "also": [
+    "sent",
+    "sent money",
+    "money",
+    "accidentally",
+    "accidentally sent",
+    "money sent"
+   ],
+   "score": 20.0,
+   "complaints": 391,
+   "expected": 7.8,
+   "labels": 13,
+   "largest_label": 0.27,
+   "largest_firm": 0.64,
+   "copied": 0.03
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "recent cfpb",
+   "also": [
+    "lawsuit",
+    "findings",
+    "writing",
+    "light",
+    "concerns",
+    "disputes"
+   ],
+   "score": 16.8,
+   "complaints": 257,
+   "expected": 2.5,
+   "labels": 4,
+   "largest_label": 0.65,
+   "largest_firm": 0.65,
+   "copied": 0.97
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "overdraft fees",
+   "also": [
+    "charged",
+    "credit union",
+    "union",
+    "sufficient funds",
+    "posting",
+    "sufficient"
+   ],
+   "score": 12.7,
+   "complaints": 623,
+   "expected": 238.5,
+   "labels": 14,
+   "largest_label": 0.8,
+   "largest_firm": 0.81,
+   "copied": 0.88
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "paycheck",
+   "also": [
+    "deposited",
+    "bills",
+    "deposits",
+    "morning",
+    "technical",
+    "employer"
+   ],
+   "score": 11.6,
+   "complaints": 293,
+   "expected": 68.8,
+   "labels": 14,
+   "largest_label": 0.62,
+   "largest_firm": 0.82,
+   "copied": 0.02
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "money",
+   "also": [
+    "back",
+    "sent",
+    "send",
+    "never",
+    "took",
+    "someone"
+   ],
+   "score": 11.5,
+   "complaints": 4912,
+   "expected": 3990.3,
+   "labels": 55,
+   "largest_label": 0.17,
+   "largest_firm": 0.26,
+   "copied": 0.04
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "lawsuit",
+   "also": [
+    "cfpb",
+    "disputes",
+    "light",
+    "handling",
+    "concerns",
+    "concerns regarding"
+   ],
+   "score": 10.9,
+   "complaints": 257,
+   "expected": 66.0,
+   "labels": 14,
+   "largest_label": 0.57,
+   "largest_firm": 0.58,
+   "copied": 0.93
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "inadequate customer",
+   "also": [
+    "complaint against",
+    "against",
+    "protection act",
+    "practices",
+    "unfair",
+    "unfair practices"
+   ],
+   "score": 9.6,
+   "complaints": 99,
+   "expected": 7.3,
+   "labels": 1,
+   "largest_label": 0.86,
+   "largest_firm": 0.9,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "performance savings",
+   "also": [
+    "interest",
+    "rates",
+    "yield",
+    "high",
+    "interest rates",
+    "high yield"
+   ],
+   "score": 7.2,
+   "complaints": 38,
+   "expected": 0.0,
+   "labels": 4,
+   "largest_label": 0.53,
+   "largest_firm": 1.0,
+   "copied": 0.81
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "lost funds",
+   "also": [
+    "recovering",
+    "impossible",
+    "claims",
+    "failed",
+    "financial institution",
+    "investigate"
+   ],
+   "score": 6.8,
+   "complaints": 64,
+   "expected": 9.2,
+   "labels": 2,
+   "largest_label": 0.84,
+   "largest_firm": 0.77,
+   "copied": 0.96
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "cfpa",
+   "also": [
+    "protection act",
+    "act",
+    "efta",
+    "unfair",
+    "financial protection",
+    "against"
+   ],
+   "score": 5.9,
+   "complaints": 49,
+   "expected": 7.1,
+   "labels": 1,
+   "largest_label": 0.82,
+   "largest_firm": 0.84,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "direct deposits",
+   "also": [
+    "outage",
+    "third party",
+    "technical",
+    "third",
+    "issue",
+    "party"
+   ],
+   "score": 5.8,
+   "complaints": 90,
+   "expected": 28.2,
+   "labels": 6,
+   "largest_label": 0.57,
+   "largest_firm": 0.78,
+   "copied": 0.08
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "zelles",
+   "also": [
+    "handling disputes",
+    "handling",
+    "concerns regarding",
+    "disputes",
+    "regarding",
+    "concerns"
+   ],
+   "score": 5.4,
+   "complaints": 36,
+   "expected": 4.0,
+   "labels": 2,
+   "largest_label": 0.83,
+   "largest_firm": 1.0,
+   "copied": 0.91
+  },
+  {
+   "week": "2025-02-03",
+   "view": 4,
+   "new": false,
+   "lead": "draft fees",
+   "also": [
+    "charged",
+    "account",
+    "funds",
+    "credit"
+   ],
+   "score": 4.9,
+   "complaints": 45,
+   "expected": 10.0,
+   "labels": 1,
+   "largest_label": 0.8,
+   "largest_firm": 0.93,
+   "copied": 0.42
+  },
+  {
+   "week": "2025-02-10",
+   "view": 1,
+   "new": false,
+   "lead": "issues platform",
+   "also": [
+    "lawsuit",
+    "concerns",
+    "disputes",
+    "investigate",
+    "cfpb"
+   ],
+   "score": 6.7,
+   "complaints": 14,
+   "expected": 0.4,
+   "labels": 1,
+   "largest_label": 0.86,
+   "largest_firm": 0.79,
+   "copied": 0.97
+  },
+  {
+   "week": "2025-02-10",
+   "view": 1,
+   "new": false,
+   "lead": "despite using",
+   "also": [],
+   "score": 5.1,
+   "complaints": 11,
+   "expected": 0.8,
+   "labels": 1,
+   "largest_label": 0.45,
+   "largest_firm": 0.55,
+   "copied": 0.97
+  },
+  {
+   "week": "2025-02-10",
+   "view": 1,
+   "new": false,
+   "lead": "serious concerns",
+   "also": [
+    "raises",
+    "transparency",
+    "lack",
+    "handling",
+    "unacceptable",
+    "financial"
+   ],
+   "score": 4.9,
+   "complaints": 21,
+   "expected": 4.9,
+   "labels": 1,
+   "largest_label": 0.19,
+   "largest_firm": 0.24,
+   "copied": 0.94
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "wrong person",
+   "also": [
+    "sent",
+    "sent money",
+    "money",
+    "money back",
+    "accidentally",
+    "money sent"
+   ],
+   "score": 12.8,
+   "complaints": 131,
+   "expected": 5.1,
+   "labels": 9,
+   "largest_label": 0.24,
+   "largest_firm": 0.6,
+   "copied": 0.03
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "vulnerable",
+   "also": [
+    "leaving",
+    "platform",
+    "error resolution",
+    "dispute resolution",
+    "unprotected",
+    "measures"
+   ],
+   "score": 11.6,
+   "complaints": 186,
+   "expected": 32.5,
+   "labels": 6,
+   "largest_label": 0.77,
+   "largest_firm": 0.46,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "recent cfpb",
+   "also": [
+    "findings",
+    "findings against",
+    "lawsuit",
+    "aligns",
+    "similar practices",
+    "having sufficient"
+   ],
+   "score": 8.2,
+   "complaints": 51,
+   "expected": 1.6,
+   "labels": 2,
+   "largest_label": 0.49,
+   "largest_firm": 0.47,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "cash apps",
+   "also": [
+    "financial",
+    "transactions",
+    "emotional",
+    "unauthorized",
+    "distress",
+    "customer support"
+   ],
+   "score": 7.1,
+   "complaints": 73,
+   "expected": 13.9,
+   "labels": 6,
+   "largest_label": 0.25,
+   "largest_firm": 0.99,
+   "copied": 0.16
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "posting charges",
+   "also": [
+    "sufficient funds",
+    "credits",
+    "overdraft fees",
+    "sufficient",
+    "recent findings",
+    "multiple overdraft"
+   ],
+   "score": 6.9,
+   "complaints": 30,
+   "expected": 0.0,
+   "labels": 1,
+   "largest_label": 1.0,
+   "largest_firm": 0.97,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "performance savings",
+   "also": [
+    "rates",
+    "interest",
+    "yield",
+    "high yield",
+    "interest rates",
+    "rate"
+   ],
+   "score": 6.5,
+   "complaints": 26,
+   "expected": 0.0,
+   "labels": 2,
+   "largest_label": 0.62,
+   "largest_firm": 1.0,
+   "copied": 0.8
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "cfpa",
+   "also": [
+    "protection act",
+    "financial protection",
+    "consumer financial",
+    "act",
+    "protection",
+    "unfair"
+   ],
+   "score": 6.1,
+   "complaints": 47,
+   "expected": 7.3,
+   "labels": 2,
+   "largest_label": 0.49,
+   "largest_firm": 0.43,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "live agent",
+   "also": [
+    "speak",
+    "able",
+    "money",
+    "support",
+    "help",
+    "trying"
+   ],
+   "score": 5.5,
+   "complaints": 55,
+   "expected": 13.6,
+   "labels": 6,
+   "largest_label": 0.22,
+   "largest_firm": 0.76,
+   "copied": 0.06
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "money",
+   "also": [
+    "back",
+    "sent",
+    "said",
+    "send",
+    "someone",
+    "withdraw"
+   ],
+   "score": 5.0,
+   "complaints": 3176,
+   "expected": 2875.4,
+   "labels": 56,
+   "largest_label": 0.13,
+   "largest_firm": 0.27,
+   "copied": 0.03
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "overdraft fees",
+   "also": [
+    "charged",
+    "credit union",
+    "union",
+    "incurred",
+    "insufficient",
+    "nfcu"
+   ],
+   "score": 5.2,
+   "complaints": 168,
+   "expected": 91.2,
+   "labels": 6,
+   "largest_label": 0.74,
+   "largest_firm": 0.62,
+   "copied": 0.88
+  },
+  {
+   "week": "2025-02-10",
+   "view": 4,
+   "new": false,
+   "lead": "issues platform",
+   "also": [
+    "concerns",
+    "cfpb",
+    "regarding"
+   ],
+   "score": 5.0,
+   "complaints": 15,
+   "expected": 0.0,
+   "labels": 1,
+   "largest_label": 0.8,
+   "largest_firm": 0.8,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-17",
+   "view": 1,
+   "new": true,
+   "lead": "tax refund",
+   "also": [
+    "closed",
+    "called",
+    "account",
+    "bank"
+   ],
+   "score": 5.6,
+   "complaints": 17,
+   "expected": 2.1,
+   "labels": 2,
+   "largest_label": 0.29,
+   "largest_firm": 0.24,
+   "copied": 0.06
+  },
+  {
+   "week": "2025-02-17",
+   "view": 4,
+   "new": false,
+   "lead": "act cfpa",
+   "also": [
+    "financial protection",
+    "consumer financial",
+    "efta",
+    "protection",
+    "unfair",
+    "fund transfer"
+   ],
+   "score": 7.9,
+   "complaints": 50,
+   "expected": 3.4,
+   "labels": 2,
+   "largest_label": 0.56,
+   "largest_firm": 0.58,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-17",
+   "view": 4,
+   "new": false,
+   "lead": "wrong person",
+   "also": [
+    "sent",
+    "money sent",
+    "money",
+    "sent money",
+    "money back",
+    "back"
+   ],
+   "score": 7.7,
+   "complaints": 50,
+   "expected": 4.1,
+   "labels": 6,
+   "largest_label": 0.32,
+   "largest_firm": 0.52,
+   "copied": 0.02
+  },
+  {
+   "week": "2025-02-17",
+   "view": 4,
+   "new": false,
+   "lead": "offenders",
+   "also": [
+    "exploit",
+    "repeat",
+    "allowed repeat",
+    "neglected",
+    "neglected protect",
+    "exploit system"
+   ],
+   "score": 6.0,
+   "complaints": 20,
+   "expected": 0.0,
+   "labels": 1,
+   "largest_label": 0.9,
+   "largest_firm": 0.95,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-17",
+   "view": 4,
+   "new": false,
+   "lead": "filing formal",
+   "also": [
+    "complaint against",
+    "complaint",
+    "against",
+    "despite",
+    "financial",
+    "failure"
+   ],
+   "score": 5.8,
+   "complaints": 84,
+   "expected": 29.6,
+   "labels": 10,
+   "largest_label": 0.12,
+   "largest_firm": 0.17,
+   "copied": 0.1
+  },
+  {
+   "week": "2025-02-17",
+   "view": 4,
+   "new": false,
+   "lead": "cash apps",
+   "also": [
+    "financial",
+    "protection",
+    "distress",
+    "failure",
+    "despite",
+    "emotional"
+   ],
+   "score": 5.4,
+   "complaints": 47,
+   "expected": 11.4,
+   "labels": 5,
+   "largest_label": 0.28,
+   "largest_firm": 0.96,
+   "copied": 0.16
+  },
+  {
+   "week": "2025-02-17",
+   "view": 4,
+   "new": false,
+   "lead": "issues platform",
+   "also": [
+    "lawsuit",
+    "disputes",
+    "recent",
+    "writing",
+    "significant",
+    "cfpb"
+   ],
+   "score": 5.0,
+   "complaints": 17,
+   "expected": 0.7,
+   "labels": 1,
+   "largest_label": 0.82,
+   "largest_firm": 0.76,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-24",
+   "view": 4,
+   "new": false,
+   "lead": "filing formal",
+   "also": [
+    "complaint against",
+    "complaint",
+    "against",
+    "financial",
+    "despite",
+    "failure"
+   ],
+   "score": 7.6,
+   "complaints": 95,
+   "expected": 25.6,
+   "labels": 13,
+   "largest_label": 0.09,
+   "largest_firm": 0.15,
+   "copied": 0.06
+  },
+  {
+   "week": "2025-02-24",
+   "view": 4,
+   "new": false,
+   "lead": "issues platform",
+   "also": [
+    "handling disputes",
+    "light",
+    "cfpb lawsuit",
+    "lawsuit",
+    "disputes",
+    "concerns"
+   ],
+   "score": 5.6,
+   "complaints": 19,
+   "expected": 0.6,
+   "labels": 1,
+   "largest_label": 0.89,
+   "largest_firm": 0.84,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-24",
+   "view": 4,
+   "new": false,
+   "lead": "wrong person",
+   "also": [
+    "sent",
+    "money",
+    "back"
+   ],
+   "score": 5.5,
+   "complaints": 28,
+   "expected": 3.4,
+   "labels": 4,
+   "largest_label": 0.21,
+   "largest_firm": 0.54,
+   "copied": 0.07
+  },
+  {
+   "week": "2025-02-24",
+   "view": 4,
+   "new": false,
+   "lead": "inc due",
+   "also": [
+    "act efta",
+    "filing complaint",
+    "efta",
+    "transfer act",
+    "against",
+    "complaint against"
+   ],
+   "score": 5.5,
+   "complaints": 15,
+   "expected": 0.0,
+   "labels": 2,
+   "largest_label": 0.47,
+   "largest_firm": 1.0,
+   "copied": 0.99
+  },
+  {
+   "week": "2025-02-24",
+   "view": 4,
+   "new": true,
+   "lead": "time assistance",
+   "also": [
+    "thank",
+    "appreciate",
+    "regarding",
+    "please let",
+    "writing formally",
+    "writing"
+   ],
+   "score": 5.2,
+   "complaints": 38,
+   "expected": 8.6,
+   "labels": 3,
+   "largest_label": 0.11,
+   "largest_firm": 0.21,
+   "copied": 0.0
+  },
+  {
+   "week": "2025-02-24",
+   "view": 4,
+   "new": false,
+   "lead": "properly investigate",
+   "also": [
+    "failure",
+    "failed",
+    "protection",
+    "despite",
+    "financial",
+    "against"
+   ],
+   "score": 5.0,
+   "complaints": 46,
+   "expected": 13.6,
+   "labels": 6,
+   "largest_label": 0.22,
+   "largest_firm": 0.13,
+   "copied": 0.05
+  },
+  {
+   "week": "2025-02-24",
+   "view": 4,
+   "new": false,
+   "lead": "neglected protect",
+   "also": [
+    "times"
+   ],
+   "score": 4.9,
+   "complaints": 12,
+   "expected": 0.0,
+   "labels": 1,
+   "largest_label": 0.92,
+   "largest_firm": 1.0,
+   "copied": 0.98
+  },
+  {
+   "week": "2025-02-24",
+   "view": 4,
+   "new": false,
+   "lead": "tax refund",
+   "also": [
+    "irs",
+    "deposited account",
+    "deposited",
+    "deposit",
+    "wait",
+    "account closed"
+   ],
+   "score": 4.9,
+   "complaints": 36,
+   "expected": 9.0,
+   "labels": 3,
+   "largest_label": 0.33,
+   "largest_firm": 0.22,
+   "copied": 0.05
+  }
+ ],
+ "surge_labels": [
+  "Other transaction problem",
+  "Managing an account / Deposits and withdrawals",
+  "Problem caused by your funds being low / Overdrafts and overdraft fees",
+  "Confusing or missing disclosures",
+  "Fraud or scam",
+  "Unauthorized transactions or other transaction problem",
+  "Managing an account / Funds not handled or disbursed as instructed",
+  "Managing an account / Problem making or receiving payments",
+  "Managing an account / Banking errors",
+  "Other service problem",
+  "Managing an account / Deposits or withdrawals",
+  "Problem caused by your funds being low / Non-sufficient funds and associated fees",
+  "Confusing or misleading advertising or marketing",
+  "Unexpected or other fees",
+  "Wrong amount charged or received",
+  "Managing an account / Fee problem",
+  "Problem caused by your funds being low / Late or other fees",
+  "Money was not available when promised",
+  "Problem caused by your funds being low / Bounced checks or returned payments"
+ ]
+}

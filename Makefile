@@ -19,6 +19,7 @@ db:
 report:
 	$(PY) -m complaintiq.report
 	$(PY) -m complaintiq.text.report
+	$(PY) -m complaintiq.text.themes_report
 
 score:
 	$(PY) -m complaintiq.score 40
@@ -29,7 +30,12 @@ text:
 	$(PY) -m complaintiq.text.prepare
 	$(PY) -m complaintiq.text.train
 
+# Uses the output of `make text`. The planted test runs once and then refuses, so its score cannot be tuned.
+themes:
+	$(PY) -m complaintiq.text.themes
+	$(PY) -m complaintiq.text.themes_run
+
 test:
 	$(PY) -m pytest -q
 
-.PHONY: all setup data db report score text test
+.PHONY: all setup data db report score text themes test

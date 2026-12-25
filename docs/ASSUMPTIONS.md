@@ -28,6 +28,10 @@ Facts with sources are in [01_industry_research.md](01_industry_research.md). Th
 | D20 | Split text data by date and open the test set once | Matches real use and prevents tuning to the test | In use |
 | D21 | Never store complaint text in the repository | Public, but about real people's money troubles | In use |
 | D22 | No larger language model for now | Labels are noisy (an AI reader agreed with 61% of them), so we expect better labels to help more than a bigger model | In use |
+| D23 | Find themes from rising phrases, not a topic model | It found 18 points more planted themes, and an analyst can see why each alarm fired | In use |
+| D24 | Remove copied complaints first, but report how many there were | 79% of the January 2025 surge was copied text. It would drown everything else | In use |
+| D25 | Set alarm levels by shuffling weeks, not by a textbook limit | Thousands of phrases are checked at once, so a normal significance level would raise constant false alarms | In use |
+| D26 | Leave surge weeks out of what counts as normal | Otherwise ordinary words raise alarms once a surge ends. Added after the first real run showed this | In use |
 
 ## Assumptions
 
@@ -44,5 +48,6 @@ Facts with sources are in [01_industry_research.md](01_industry_research.md). Th
 | Date | Change |
 |---|---|
 | 2026-12-25 | First version |
+| 2026-12-25 | Theme detector built. D23 to D26 added |
 | 2026-12-25 | Classifier planned before reading any text. D18 to D22 added, D08 settled |
 | 2026-12-25 | Thin version built. D14 to D17 added, D16 after the first design failed its own test |

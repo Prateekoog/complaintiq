@@ -1,0 +1,380 @@
+{
+  "topics": {
+    "Gift cards": {
+      "complaints": 69,
+      "largest_category": 0.13043478260869565,
+      "used": true,
+      "normal_week": 8.833333333333334
+    },
+    "Stolen or altered cheques": {
+      "complaints": 53,
+      "largest_category": 0.16981132075471697,
+      "used": true,
+      "normal_week": 6.0
+    },
+    "Mobile cheque deposit": {
+      "complaints": 61,
+      "largest_category": 0.5081967213114754,
+      "used": false,
+      "normal_week": 9.0
+    },
+    "Security codes": {
+      "complaints": 69,
+      "largest_category": 0.11594202898550725,
+      "used": true,
+      "normal_week": 7.416666666666667
+    },
+    "Changed phone number": {
+      "complaints": 39,
+      "largest_category": 0.1794871794871795,
+      "used": false,
+      "normal_week": 6.0
+    },
+    "Rental scams": {
+      "complaints": 179,
+      "largest_category": 0.24022346368715083,
+      "used": true,
+      "normal_week": 23.416666666666668
+    },
+    "Job scams": {
+      "complaints": 8,
+      "largest_category": 0.5,
+      "used": false,
+      "normal_week": 1.5833333333333333
+    },
+    "Cryptocurrency": {
+      "complaints": 234,
+      "largest_category": 0.2905982905982906,
+      "used": true,
+      "normal_week": 14.666666666666666
+    },
+    "Travel bookings": {
+      "complaints": 248,
+      "largest_category": 0.3024193548387097,
+      "used": true,
+      "normal_week": 32.166666666666664
+    },
+    "Subscriptions": {
+      "complaints": 88,
+      "largest_category": 0.25,
+      "used": true,
+      "normal_week": 8.666666666666666
+    },
+    "Deceased customers": {
+      "complaints": 66,
+      "largest_category": 0.15151515151515152,
+      "used": true,
+      "normal_week": 7.75
+    },
+    "Balance transfers": {
+      "complaints": 105,
+      "largest_category": 0.20952380952380953,
+      "used": true,
+      "normal_week": 12.416666666666666
+    },
+    "Welcome bonuses": {
+      "complaints": 265,
+      "largest_category": 0.2528301886792453,
+      "used": true,
+      "normal_week": 31.166666666666668
+    },
+    "Cash machine errors": {
+      "complaints": 43,
+      "largest_category": 0.32558139534883723,
+      "used": true,
+      "normal_week": 5.25
+    },
+    "Wages": {
+      "complaints": 387,
+      "largest_category": 0.24289405684754523,
+      "used": true,
+      "normal_week": 39.25
+    },
+    "Automatic payments": {
+      "complaints": 212,
+      "largest_category": 0.22169811320754718,
+      "used": true,
+      "normal_week": 24.5
+    },
+    "Building work": {
+      "complaints": 35,
+      "largest_category": 0.2571428571428571,
+      "used": false,
+      "normal_week": 6.0
+    },
+    "Older parents": {
+      "complaints": 168,
+      "largest_category": 0.14285714285714285,
+      "used": true,
+      "normal_week": 24.583333333333332
+    },
+    "Identity documents": {
+      "complaints": 231,
+      "largest_category": 0.12121212121212122,
+      "used": true,
+      "normal_week": 22.083333333333332
+    },
+    "Wires": {
+      "complaints": 280,
+      "largest_category": 0.26071428571428573,
+      "used": true,
+      "normal_week": 35.75
+    }
+  },
+  "practice": [
+    "Gift cards",
+    "Stolen or altered cheques",
+    "Security codes"
+  ],
+  "levels": {
+    "Rising phrases": [
+      4.644894243092633,
+      4.779590761736785
+    ],
+    "Category labels": [
+      3.380302459937715,
+      3.4556154886882133
+    ],
+    "Topic model": [
+      3.155421524186888,
+      3.3790463880042183
+    ]
+  },
+  "false_alarm_rate_fresh": {
+    "Rising phrases": 0.055,
+    "Category labels": 0.035,
+    "Topic model": 0.05
+  },
+  "found": {
+    "easy": {
+      "5": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "10": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.007692307692307693
+      },
+      "20": {
+        "Category labels": 0.08181818181818182,
+        "Rising phrases": 0.42727272727272725,
+        "Topic model": 0.16363636363636364
+      },
+      "30": {
+        "Category labels": 0.03333333333333333,
+        "Rising phrases": 0.8888888888888888,
+        "Topic model": 0.23333333333333334
+      }
+    },
+    "hard": {
+      "5": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "10": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "20": {
+        "Category labels": 0.08181818181818182,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "30": {
+        "Category labels": 0.011111111111111112,
+        "Rising phrases": 0.011111111111111112,
+        "Topic model": 0.08888888888888889
+      }
+    }
+  },
+  "gain": {
+    "easy": {
+      "Category labels": [
+        0.22820512820512823,
+        0.13846153846153847,
+        0.31732371794871783
+      ],
+      "Topic model": [
+        0.1801282051282051,
+        0.10447115384615385,
+        0.25578525641025635
+      ]
+    },
+    "hard": {
+      "Category labels": [
+        -0.023076923076923075,
+        -0.07115384615384615,
+        0.0038461538461538464
+      ],
+      "Topic model": [
+        -0.01346153846153846,
+        -0.04038461538461538,
+        0.0
+      ]
+    }
+  },
+  "weeks_to_find": {
+    "easy": {
+      "Category labels": 3.4166666666666665,
+      "Rising phrases": 3.4803149606299213,
+      "Topic model": 2.7
+    },
+    "hard": {
+      "Category labels": 4.0,
+      "Rising phrases": 3.0,
+      "Topic model": 3.75
+    }
+  },
+  "share_planted": {
+    "easy": {
+      "Category labels": 0.5847701149425287,
+      "Rising phrases": 0.4796747967479675,
+      "Topic model": 0.2969662709628792
+    },
+    "hard": {
+      "Category labels": 0.5857142857142856,
+      "Rising phrases": 0.18143459915611815,
+      "Topic model": 0.3203289882060832
+    }
+  },
+  "by_topic": {
+    "easy": {
+      "Automatic payments": {
+        "Category labels": 0.025,
+        "Rising phrases": 0.25,
+        "Topic model": 0.0
+      },
+      "Balance transfers": {
+        "Category labels": 0.3,
+        "Rising phrases": 0.3333333333333333,
+        "Topic model": 0.0
+      },
+      "Cash machine errors": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Cryptocurrency": {
+        "Category labels": 0.05,
+        "Rising phrases": 0.275,
+        "Topic model": 0.0
+      },
+      "Deceased customers": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Identity documents": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.25,
+        "Topic model": 0.025
+      },
+      "Older parents": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.225,
+        "Topic model": 0.0
+      },
+      "Rental scams": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.225,
+        "Topic model": 0.0
+      },
+      "Subscriptions": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.3333333333333333,
+        "Topic model": 0.0
+      },
+      "Travel bookings": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.05,
+        "Topic model": 0.0
+      },
+      "Wages": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.4,
+        "Topic model": 0.0
+      },
+      "Welcome bonuses": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.5,
+        "Topic model": 0.45
+      },
+      "Wires": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.5,
+        "Topic model": 0.525
+      }
+    },
+    "hard": {
+      "Automatic payments": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Balance transfers": {
+        "Category labels": 0.3,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Cash machine errors": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Cryptocurrency": {
+        "Category labels": 0.025,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Deceased customers": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Identity documents": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Older parents": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Rental scams": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Subscriptions": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Travel bookings": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Wages": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.0
+      },
+      "Welcome bonuses": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.0,
+        "Topic model": 0.175
+      },
+      "Wires": {
+        "Category labels": 0.0,
+        "Rising phrases": 0.025,
+        "Topic model": 0.025
+      }
+    }
+  }
+}

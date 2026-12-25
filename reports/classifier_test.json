@@ -1,0 +1,145 @@
+{
+  "cutoff": 0.819137992205994,
+  "validation_accuracy_when_accepted": 0.9004796163069544,
+  "validation_accepted": 0.17873981997428204,
+  "both_months": {
+    "complaints": 14573,
+    "macro_f1": 0.5523661439005412,
+    "rules_macro_f1": 0.32243795740404324,
+    "accuracy": 0.6149728950799423,
+    "right_in_top_two": 0.7918753859877856,
+    "accepted": 0.17800041172030467,
+    "accuracy_when_accepted": 0.9144178874325366
+  },
+  "macro_f1_interval": [
+    0.536984150573558,
+    0.5673848796965179
+  ],
+  "gain_over_rules": [
+    0.22992818649649793,
+    0.2144565490930922,
+    0.2445924568266212
+  ],
+  "january_surge": {
+    "complaints": 9506,
+    "macro_f1": 0.5382064538517873,
+    "rules_macro_f1": 0.32753438895114,
+    "accuracy": 0.6089837997054491,
+    "right_in_top_two": 0.7837155480749001,
+    "accepted": 0.1837786661056175,
+    "accuracy_when_accepted": 0.9175729822552948
+  },
+  "february_normal": {
+    "complaints": 5067,
+    "macro_f1": 0.5670151336077219,
+    "rules_macro_f1": 0.30853058781702974,
+    "accuracy": 0.6262088020524965,
+    "right_in_top_two": 0.8071837379119795,
+    "accepted": 0.1671600552595224,
+    "accuracy_when_accepted": 0.9079102715466352
+  },
+  "by_label": [
+    {
+      "label": "Access and account blocks",
+      "complaints": 1533,
+      "precision": 0.524,
+      "recall": 0.628,
+      "f1": 0.571
+    },
+    {
+      "label": "Delays",
+      "complaints": 661,
+      "precision": 0.358,
+      "recall": 0.49,
+      "f1": 0.414
+    },
+    {
+      "label": "Disputed transactions",
+      "complaints": 4113,
+      "precision": 0.742,
+      "recall": 0.66,
+      "f1": 0.699
+    },
+    {
+      "label": "Errors or instructions missed",
+      "complaints": 2231,
+      "precision": 0.44,
+      "recall": 0.42,
+      "f1": 0.43
+    },
+    {
+      "label": "Financial difficulties",
+      "complaints": 82,
+      "precision": 0.594,
+      "recall": 0.463,
+      "f1": 0.521
+    },
+    {
+      "label": "Fraud and scams",
+      "complaints": 2419,
+      "precision": 0.591,
+      "recall": 0.591,
+      "f1": 0.591
+    },
+    {
+      "label": "General administration",
+      "complaints": 149,
+      "precision": 0.294,
+      "recall": 0.201,
+      "f1": 0.239
+    },
+    {
+      "label": "Information provided",
+      "complaints": 488,
+      "precision": 0.613,
+      "recall": 0.652,
+      "f1": 0.632
+    },
+    {
+      "label": "Lending decisions",
+      "complaints": 229,
+      "precision": 0.613,
+      "recall": 0.721,
+      "f1": 0.663
+    },
+    {
+      "label": "Price, fees and charges",
+      "complaints": 2668,
+      "precision": 0.764,
+      "recall": 0.766,
+      "f1": 0.765
+    }
+  ],
+  "calibration": [
+    {
+      "confidence": "(0.0, 0.3]",
+      "complaints": 1918,
+      "said": 0.2528213626972618,
+      "right": 0.34254431699687177
+    },
+    {
+      "confidence": "(0.3, 0.5]",
+      "complaints": 5084,
+      "said": 0.3964820419185018,
+      "right": 0.4675452399685287
+    },
+    {
+      "confidence": "(0.5, 0.7]",
+      "complaints": 3317,
+      "said": 0.5940148197994783,
+      "right": 0.6722942417847453
+    },
+    {
+      "confidence": "(0.7, 0.9]",
+      "complaints": 2767,
+      "said": 0.7993538227357062,
+      "right": 0.8265269244669317
+    },
+    {
+      "confidence": "(0.9, 1.0]",
+      "complaints": 1487,
+      "said": 0.9480922313911508,
+      "right": 0.948890383322125
+    }
+  ]
+}

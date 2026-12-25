@@ -70,4 +70,4 @@ The last column matters for the escalation model later. Using a "No" column ther
 
 ## Not included yet
 
-Complaint text. It arrives with the classifier, using real human-written complaints (decision D08).
+Complaint text for the synthetic bank. The classifier uses real US complaints instead, kept apart from this data. See the [classifier plan](CLASSIFIER_PLAN.md).

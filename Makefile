@@ -18,11 +18,18 @@ db:
 
 report:
 	$(PY) -m complaintiq.report
+	$(PY) -m complaintiq.text.report
 
 score:
 	$(PY) -m complaintiq.score 40
 
+# Needs three CFPB archive files in data/external/cfpb. See docs/CLASSIFIER_PLAN.md.
+text:
+	$(PY) -m complaintiq.text.load
+	$(PY) -m complaintiq.text.prepare
+	$(PY) -m complaintiq.text.train
+
 test:
 	$(PY) -m pytest -q
 
-.PHONY: all setup data db report score test
+.PHONY: all setup data db report score text test

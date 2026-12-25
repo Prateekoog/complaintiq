@@ -13,7 +13,7 @@ Facts with sources are in [01_industry_research.md](01_industry_research.md). Th
 | D05 | Use the 2027 COM001 categories as the base taxonomy, grouped to a workable number | The outgoing list is about to be replaced | In use, grouped to 12 labels |
 | D06 | Store which complaint clock applies: 15 business days or 8 weeks | A payments case managed to 8 weeks would breach its limit | In use |
 | D07 | Add a synthetic vulnerability flag, for outcome monitoring only | Firms must watch for groups with worse outcomes. It is not a Module D input without a separate fairness review | In use |
-| D08 | Train and test the text classifier on real human-written complaints where possible | Text we generate ourselves is too easy to classify and would inflate results | Proposed, decide before Stage 4. Complaint text is left out until then |
+| D08 | Train and test the text classifier on real human-written complaints where possible | Text we generate ourselves is too easy to classify and would inflate results | In use. US text from the CFPB archive, see the [classifier plan](CLASSIFIER_PLAN.md) |
 | D09 | Plant known issues, decoys and one ineffective fix in the synthetic data | Gives a ground truth, so we can measure misses and false alarms | Partly in use: one cause, three decoys. The useless fix is tested in simulation only |
 | D10 | Do not store FOS decision text in the repository | Site terms | Agreed in Stage 1 draft |
 | D11 | Use BERTopic, transformers or extra boosting libraries only if they beat a simpler option | Fewer models, better defended | Agreed in Stage 1 draft |
@@ -23,6 +23,11 @@ Facts with sources are in [01_industry_research.md](01_industry_research.md). Th
 | D15 | Link complaints to refunds by customer within 45 days, not by label or recorded process | Labels are broad and the process field is often blank or wrong | In use |
 | D16 | Compare affected refunds with automatic refunds under £100 | Spot-checked refunds shared the queue. See [method notes](METHOD_NOTES.md) | In use, replaced the first design |
 | D17 | Analysis code may not read the planted answers | Otherwise the result means nothing. Enforced by a test | In use |
+| D18 | Exclude the CFPB category "Other transaction problem" | 95% of its 47,599 complaints are about two companies, which looks like a mass campaign | In use |
+| D19 | Hold back 10 unclear categories until samples are read | Their names do not say what the problem was | Done: 2 kept, 1 moved, 7 dropped |
+| D20 | Split text data by date and open the test set once | Matches real use and prevents tuning to the test | In use |
+| D21 | Never store complaint text in the repository | Public, but about real people's money troubles | In use |
+| D22 | No larger language model for now | Labels are noisy (an AI reader agreed with 61% of them), so we expect better labels to help more than a bigger model | In use |
 
 ## Assumptions
 
@@ -30,7 +35,7 @@ Facts with sources are in [01_industry_research.md](01_industry_research.md). Th
 |---|---|---|
 | A01 | A FOS referral rate near 5% of complaints is a sensible starting point for synthetic data | Class balance would be unrealistic. The estimate is rough |
 | A02 | Internal escalation rates are not published, so any value we use is invented | Must never be quoted as an industry figure |
-| A03 | US narrative text can stand in for UK text when testing the classification method | UK performance is unknown. State this in the model card |
+| A03 | US complaint text can stand in for UK text when testing the classification method | UK performance is unknown. State this in the model card |
 | A04 | Work runs on an 8 GB Apple M1 with about 23 GB free disk | Limits embedding models and data size |
 | A05 | Refund volumes, review capacity, fraud rates and the link from delay to complaints are invented | Effect sizes mean nothing outside this project |
 
@@ -39,4 +44,5 @@ Facts with sources are in [01_industry_research.md](01_industry_research.md). Th
 | Date | Change |
 |---|---|
 | 2026-12-25 | First version |
+| 2026-12-25 | Classifier planned before reading any text. D18 to D22 added, D08 settled |
 | 2026-12-25 | Thin version built. D14 to D17 added, D16 after the first design failed its own test |

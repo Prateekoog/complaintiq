@@ -18,10 +18,10 @@ plt.rcParams.update({
 })
 
 
-def _finish(fig, title, subtitle, path):
+def _finish(fig, title, subtitle, path, note="Synthetic data. Not real bank customers."):
     fig.text(0.02, 0.965, title, fontsize=14, fontweight="bold", va="top")
     fig.text(0.02, 0.905, subtitle, fontsize=10.5, color=MUTED, va="top")
-    fig.text(0.02, 0.015, "Synthetic data. Not real bank customers.", fontsize=8.5, color=MUTED)
+    fig.text(0.02, 0.015, note, fontsize=8.5, color=MUTED)
     fig.savefig(path, facecolor="white")
     plt.close(fig)
 

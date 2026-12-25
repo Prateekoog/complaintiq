@@ -1,0 +1,71 @@
+{
+  "chosen": "Logistic regression, C=3, balanced",
+  "train": 16785,
+  "valid": 4666,
+  "results": {
+    "Always the largest label": {
+      "macro_f1": 0.04781474233529028,
+      "accuracy": 0.3141877411058723
+    },
+    "Keyword rules": {
+      "macro_f1": 0.31847205436627657,
+      "accuracy": 0.4372053150450064
+    },
+    "Logistic regression, C=0.3, plain": {
+      "macro_f1": 0.3965923584884618,
+      "accuracy": 0.6127303900557223
+    },
+    "Logistic regression, C=0.3, balanced": {
+      "macro_f1": 0.5255908757995632,
+      "accuracy": 0.6191598799828547
+    },
+    "Logistic regression, C=1, plain": {
+      "macro_f1": 0.46703489546921484,
+      "accuracy": 0.6408058294042006
+    },
+    "Logistic regression, C=1, balanced": {
+      "macro_f1": 0.557604165982307,
+      "accuracy": 0.6414487783969138
+    },
+    "Logistic regression, C=3, plain": {
+      "macro_f1": 0.501559502536899,
+      "accuracy": 0.6423060437205315
+    },
+    "Logistic regression, C=3, balanced": {
+      "macro_f1": 0.5617965321040305,
+      "accuracy": 0.643591941705958
+    },
+    "Logistic regression, C=10, plain": {
+      "macro_f1": 0.5064406024466772,
+      "accuracy": 0.6371624517788256
+    },
+    "Logistic regression, C=10, balanced": {
+      "macro_f1": 0.5549517369167722,
+      "accuracy": 0.6429489927132448
+    },
+    "Naive Bayes, alpha=0.1": {
+      "macro_f1": 0.4567065559042325,
+      "accuracy": 0.6230175739391342
+    },
+    "Naive Bayes, alpha=0.5": {
+      "macro_f1": 0.45698342304647105,
+      "accuracy": 0.6275182168881269
+    },
+    "Naive Bayes, alpha=1.0": {
+      "macro_f1": 0.4309750192364484,
+      "accuracy": 0.6114444920702957
+    },
+    "Linear SVM, C=0.05, balanced": {
+      "macro_f1": 0.5311685297598709,
+      "accuracy": 0.638448349764252
+    },
+    "Linear SVM, C=0.2, balanced": {
+      "macro_f1": 0.5508302544466771,
+      "accuracy": 0.649807115302186
+    },
+    "Linear SVM, C=1, balanced": {
+      "macro_f1": 0.5406591340669893,
+      "accuracy": 0.6408058294042006
+    }
+  }
+}

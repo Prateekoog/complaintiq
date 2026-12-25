@@ -26,3 +26,13 @@ def test_readme_numbers_match_the_results():
                      f"{m['fix_avoided_low']:,.0f} to {m['fix_avoided_high']:,.0f}",
                      f"{m['fix_simple_avoided']:,.0f}", f"{m['recorded_as_refunds']:.0f}%"):
         assert expected in readme, expected
+
+
+def test_readme_classifier_numbers_match_the_test_scores():
+    t, readme = json.loads(Path("reports/classifier_test.json").read_text())["both_months"], Path("README.md").read_text()
+    assert f"macro F1 {t['macro_f1']:.2f} against {t['rules_macro_f1']:.2f}" in readme
+    assert f"only {t['accepted']:.0%} of complaints" in readme
+
+
+def test_no_complaint_text_or_downloads_can_be_committed():
+    assert "data/" in Path(".gitignore").read_text().split()

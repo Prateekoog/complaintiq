@@ -1,0 +1,58 @@
+sub_issue,issue,complaints,label,status,reason
+Overdrafts and overdraft fees,Problem caused by your funds being low,9106,"Price, fees and charges",use,
+Non-sufficient funds and associated fees,Problem caused by your funds being low,828,"Price, fees and charges",use,
+Late or other fees,Problem caused by your funds being low,268,"Price, fees and charges",use,
+Fee problem,Managing an account,448,"Price, fees and charges",use,
+Fees charged for closing account,Closing an account,143,"Price, fees and charges",use,
+Problem with fees,Fees or interest,2718,"Price, fees and charges",use,
+Charged too much interest,Fees or interest,1277,"Price, fees and charges",use,
+Unexpected increase in interest rate,Fees or interest,422,"Price, fees and charges",use,
+,Unexpected or other fees,346,"Price, fees and charges",use,Money transfer issue with no sub-issue
+Transaction was not authorized,Problem with a lender or other company charging your account,3492,Disputed transactions,use,
+Card was charged for something you did not purchase with the card,Problem with a purchase shown on your statement,2133,Disputed transactions,use,
+Credit card company isn't resolving a dispute about a purchase on your statement,Problem with a purchase shown on your statement,6495,Disputed transactions,use,
+Overcharged for something you did purchase with the card,Problem with a purchase shown on your statement,289,Disputed transactions,use,
+,Unauthorized transactions or other transaction problem,2530,Disputed transactions,use,Money transfer issue with no sub-issue
+,Fraud or scam,6076,Fraud and scams,use,Money transfer issue with no sub-issue
+Account opened without my consent or knowledge,Opening an account,1300,Fraud and scams,use,Identity theft
+Card opened without my consent or knowledge,Getting a credit card,4367,Fraud and scams,use,Identity theft
+Company closed your account,Closing an account,2273,Access and account blocks,use,
+Can't close your account,Closing an account,793,Access and account blocks,use,Read 30: 21 fit Access and account blocks
+Unable to open an account,Opening an account,1257,Access and account blocks,use,
+Company closed your account,Closing your account,2207,Access and account blocks,use,
+Can't close your account,Closing your account,643,,exclude,"Read 30: 16 fit Access and account blocks, below the 70% rule"
+Can't use card to make purchases,Trouble using your card,1024,,exclude,"Read 30: 18 fit Access and account blocks, below the 70% rule"
+Problem using a debit or ATM card,Managing an account,4380,Disputed transactions,use,Read 30: 24 fit Disputed transactions
+Problem accessing account,Managing an account,1748,,exclude,"Read 30: 9 fit Digital access, below the 70% rule"
+,Trouble accessing funds in your mobile or digital wallet,1099,Access and account blocks,use,"Read 30: 21 were frozen or closed accounts, so moved from Digital access"
+Funds not received from closed account,Closing an account,1641,Delays,use,
+,Money was not available when promised,1183,Delays,use,Money transfer issue with no sub-issue
+Delay in processing application,Getting a credit card,199,Delays,use,
+Deposits and withdrawals,Managing an account,10482,,exclude,"Read 30: 8 fit Delays, below the 70% rule"
+Cashing a check,Managing an account,491,,exclude,"Read 30: 9 fit Delays, below the 70% rule"
+Banking errors,Managing an account,2441,Errors or instructions missed,use,
+Funds not handled or disbursed as instructed,Managing an account,2599,Errors or instructions missed,use,
+Problem making or receiving payments,Managing an account,1397,Errors or instructions missed,use,
+Problem during payment process,Problem when making payments,2321,Errors or instructions missed,use,
+Can't stop withdrawals from your account,Problem with a lender or other company charging your account,285,Errors or instructions missed,use,
+Money was taken from your account on the wrong day or for the wrong amount,Problem with a lender or other company charging your account,504,Errors or instructions missed,use,
+,Wrong amount charged or received,295,Errors or instructions missed,use,Money transfer issue with no sub-issue
+Application denied,Getting a credit card,1232,Lending decisions,use,
+Credit card company won't increase or decrease your credit limit,Trouble using your card,415,Lending decisions,use,
+Credit card company won't work with you while you're going through financial hardship,Struggling to pay your bill,551,Financial difficulties,use,Smallest group
+Didn't receive terms that were advertised,Opening an account,726,Information provided,use,
+Confusing or missing disclosures,Opening an account,142,Information provided,use,
+Didn't receive advertised or promotional terms,"Advertising and marketing, including promotional offers",901,Information provided,use,
+Confusing or misleading advertising about the credit card,"Advertising and marketing, including promotional offers",622,Information provided,use,
+,Confusing or missing disclosures,1393,,exclude,"Read 30: 6 fit Information provided, below the 70% rule"
+Problem with customer service,"Other features, terms, or problems",421,General administration,use,
+,Problem with customer service,275,General administration,use,Money transfer issue with no sub-issue
+,Other transaction problem,47599,,exclude,95% come from two companies in what looks like a mass campaign
+,Other service problem,1537,,exclude,Says nothing about the problem
+Other problem,"Other features, terms, or problems",2205,,exclude,Says nothing about the problem
+Problem with rewards from credit card,"Other features, terms, or problems",934,,exclude,"Read 30: 14 fit Information provided, below the 70% rule"
+Privacy issues,"Other features, terms, or problems",333,,exclude,Outside our labels
+Problem with balance transfer,"Other features, terms, or problems",251,,exclude,Outside our labels
+,Incorrect information on your report,9170,,exclude,"US credit reporting, a different process"
+,Problem with a company's investigation into an existing problem,7032,,exclude,"US credit reporting, a different process"
+,Improper use of your report,479,,exclude,"US credit reporting, a different process"

@@ -5,3 +5,4 @@ statsmodels==0.14.*
 SQLAlchemy==2.*
 psycopg2-binary==2.9.*
 pytest==8.*
+scikit-learn==1.10.*

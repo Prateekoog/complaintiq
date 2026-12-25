@@ -1,0 +1,23 @@
+{
+  "banks": 40,
+  "did_error_pct": -5.20951825884958,
+  "simple_error_pct": 10.624924518872895,
+  "covered": 36,
+  "useless_did_pct": -2.777387459859991,
+  "useless_simple_pct": 7.13502259548761,
+  "useless_did_claims": 2,
+  "useless_simple_drops": 39,
+  "main_bank": {
+    "seed": 20261225,
+    "true_avoided": 1188,
+    "true_pct": 75.76530612244898,
+    "did_avoided": 1050.9832562279828,
+    "did_pct": 72.13420276008506,
+    "simple_avoided": 1296.629471067532,
+    "simple_pct": 76.15452998441042,
+    "low": 917.3656683322225,
+    "high": 1216.5352219069118,
+    "covered": true,
+    "excludes_zero": true
+  }
+}
